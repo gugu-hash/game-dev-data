@@ -97,7 +97,7 @@ if(master){
  };
 }
 if(location.protocol==='https:'||location.protocol==='http:'){
- all('a[href$="index.html"]').forEach(a=>a.href=a.href.replace(/index\.html$/,''));
+ all('a[href*="index.html"]').forEach(a=>a.href=a.href.replace(/index\.html(?=#|$)/,''));
 }
 if(location.protocol==='file:'){
  all('a[download]').forEach(a=>{

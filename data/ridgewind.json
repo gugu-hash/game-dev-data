@@ -1,5 +1,5 @@
 {
-  "schema": "game-dev-data/1.0",
+  "schema": "game-dev-data/1.1",
   "task_id": "ridgewind-drift-v2",
   "title": {
     "zh": "雾岭对决 · 山路漂移",
@@ -308,6 +308,384 @@
         "sectors_on_target": 4,
         "medal": "gold",
         "frame": "assets/result-balanced.jpg"
+      }
+    ]
+  },
+  "level_design": {
+    "source": "GDD 03, section 4. Edited bilingual excerpts. Art callouts added for this presentation.",
+    "media": "AI concept illustrations added after the brief. Prototype images and timecodes refer to the earlier V2 build and illustrate related actions, not identical layouts. Coordinates use percentages from the upper-left of each uncropped concept.",
+    "stages": [
+      {
+        "slug": "ridge",
+        "section": "4.1",
+        "name": {
+          "zh": "山脊高速弯",
+          "en": "Open ridge"
+        },
+        "theme": {
+          "zh": "车速与制动",
+          "en": "Braking distance"
+        },
+        "light": {
+          "zh": "开阔天光",
+          "en": "High daylight"
+        },
+        "goal": {
+          "zh": "第一道宽弯允许抓地通过，也给了车手一次起漂机会。长视距让玩家能在转向前预估速度，决定把第一脚刹车放在哪里。",
+          "en": "The first sweeper works on grip or in a slide. The long sightline lets the driver judge speed and choose a braking point before turning."
+        },
+        "staging": {
+          "zh": "山肩开阔，路边只有低矮的草丛。护栏在远处先画出整条弧线，近处的立柱迅速掠过。幽灵车提供配速参照，双方可以穿过彼此。",
+          "en": "Low scrub leaves the ridge exposed. The far rail sketches a long arc while nearby posts flash past. A non-colliding ghost sets the pace."
+        },
+        "recovery": {
+          "zh": "入弯过快时，车头虽然朝向弯内，外侧路缘却越来越近。保留这段视野，玩家还有机会收油修正。",
+          "en": "With too much entry speed the car can point inward yet run wide. Keeping the outer edge visible gives the driver time to lift."
+        },
+        "beats": [
+          {
+            "zh": "随幽灵发车",
+            "en": "Launch beside the ghost"
+          },
+          {
+            "zh": "沿护栏估算制动距离",
+            "en": "Judge braking from the rail"
+          },
+          {
+            "zh": "回正给油或延长侧滑",
+            "en": "Accelerate or extend the slide"
+          }
+        ],
+        "details": [
+          {
+            "x_pct": 53.0,
+            "y_pct": 43.0,
+            "label": {
+              "zh": "护栏弧线",
+              "en": "Guardrail arc"
+            },
+            "detail": {
+              "zh": "连续金属护栏提前画出宽弯的走向。第一脚制动发生在车头真正进弯之前。",
+              "en": "A continuous guardrail reveals the direction of the bend well before turn-in."
+            }
+          },
+          {
+            "x_pct": 22.0,
+            "y_pct": 53.0,
+            "label": {
+              "zh": "路肩分界",
+              "en": "Pale shoulder"
+            },
+            "detail": {
+              "zh": "深色沥青与浅色山肩保持明暗差异，远处的路面收窄也清楚可见。",
+              "en": "The contrast between the dark asphalt and pale shoulder keeps the road legible as it narrows in the distance."
+            }
+          },
+          {
+            "x_pct": 77.0,
+            "y_pct": 59.0,
+            "label": {
+              "zh": "立柱间距",
+              "en": "Passing posts"
+            },
+            "detail": {
+              "zh": "近处立柱加快掠过，远峰却几乎不动。两种运动速度让加速变得可见。",
+              "en": "The posts rush past while the peaks barely move. The difference conveys acceleration."
+            }
+          }
+        ],
+        "requirements": [
+          "DRIVE-01",
+          "CAMERA-01"
+        ],
+        "diagram": "route",
+        "prototype_at_s": 0,
+        "prototype_topic": {
+          "zh": "连续反打",
+          "en": "Countersteer"
+        },
+        "concept": "assets/art-r1.webp",
+        "prototype_still": "assets/ridgewind-zone-1.jpg",
+        "figure": "assets/ridgewind-route.png"
+      },
+      {
+        "slug": "pines",
+        "section": "4.2",
+        "name": {
+          "zh": "松林组合弯",
+          "en": "Pine switchbacks"
+        },
+        "theme": {
+          "zh": "侧滑转换",
+          "en": "Linking bends"
+        },
+        "light": {
+          "zh": "林间斑光",
+          "en": "Dappled light"
+        },
+        "goal": {
+          "zh": "第一弯多滑一段能延长连击，却会挤掉下一弯需要的横向空间。反打从哪里开始，要看下一处入口在哪里。",
+          "en": "Holding the first slide can extend a chain at the cost of space for the next bend. The next entry determines when to countersteer."
+        },
+        "staging": {
+          "zh": "林线收紧后，外侧树干迅速掠过。内侧让出一个开口，车尾仍在滑动时，下一段反向弯的路肩已经进入视野。",
+          "en": "The forest closes in. Trunks rush past on the outside, but a gap on the inside reveals the next shoulder before the rear settles."
+        },
+        "recovery": {
+          "zh": "反打太晚，车尾还留在上一弯的外侧。修正过大则会越过下一弯的目标方向。正常收漂和碰撞断链必须听得出、看得清。",
+          "en": "Late steering leaves the rear wide. Too much correction takes the nose past the new heading. A clean exit and a broken chain need distinct sights and sounds."
+        },
+        "beats": [
+          {
+            "zh": "林口收油",
+            "en": "Lift at the tree line"
+          },
+          {
+            "zh": "看下一弯决定收漂时机",
+            "en": "Read the gap before unwinding"
+          },
+          {
+            "zh": "反向切入，保持连贯",
+            "en": "Settle into the reverse bend"
+          }
+        ],
+        "details": [
+          {
+            "x_pct": 49.0,
+            "y_pct": 43.0,
+            "label": {
+              "zh": "林间开口",
+              "en": "Break in the trees"
+            },
+            "detail": {
+              "zh": "内侧林缘后退，让一道亮路肩从树干之间先露出来，给换向留出提前量。",
+              "en": "A break in the trees reveals a sliver of shoulder early enough to set up the change of direction."
+            }
+          },
+          {
+            "x_pct": 30.0,
+            "y_pct": 69.0,
+            "label": {
+              "zh": "斑驳路面",
+              "en": "Sun patches"
+            },
+            "detail": {
+              "zh": "斑光横跨路面，明暗交替强化速度感。阴影里仍要能看出沥青纹理。",
+              "en": "Light bands sweep across the road to convey speed. Asphalt texture must survive in the shadows."
+            }
+          },
+          {
+            "x_pct": 76.0,
+            "y_pct": 61.0,
+            "label": {
+              "zh": "连续边线",
+              "en": "Edge marking"
+            },
+            "detail": {
+              "zh": "落叶堆在白线以外。白线从亮处一直延入阴影，避免把光斑边缘看成道路边界。",
+              "en": "Leaf litter stays beyond the white line, which runs unbroken from sun into shadow."
+            }
+          }
+        ],
+        "requirements": [
+          "DRIFT-02",
+          "DRIFT-03"
+        ],
+        "diagram": "route",
+        "prototype_at_s": 12,
+        "prototype_topic": {
+          "zh": "林间外线",
+          "en": "Forest drift"
+        },
+        "concept": "assets/art-r2.webp",
+        "prototype_still": "assets/ridgewind-zone-2.jpg",
+        "figure": "assets/ridgewind-route.png"
+      },
+      {
+        "slug": "hairpin",
+        "section": "4.3",
+        "name": {
+          "zh": "临崖发卡",
+          "en": "Cliff hairpin"
+        },
+        "theme": {
+          "zh": "内外线取舍",
+          "en": "Risk and reward"
+        },
+        "light": {
+          "zh": "山廊明暗交界",
+          "en": "Tunnel threshold"
+        },
+        "goal": {
+          "zh": "幽灵车先切入内线。紧贴弯心能缩短用时，放宽路线则有机会拿到漂移加成。车手在制动前就要知道车尾还剩多少余地。",
+          "en": "The ghost takes the inside line. The apex saves time, but a controlled slide near the outside earns a bonus. The driver has to read the margin before braking."
+        },
+        "staging": {
+          "zh": "从背阴的山廊驶出，先看见回头弯的护栏，再看见更低一层的出口公路。车头开始对准出口时，车尾仍在滑，镜头同时保留外侧边界和前路。",
+          "en": "Leaving the shade reveals the outer rail and then the lower road. As the nose points toward the exit the rear still slides. Keep both the outer margin and the exit in frame."
+        },
+        "recovery": {
+          "zh": "越过路面边界立即停分，撞上护栏会断链。坠落后回到最近安全点，重走同一段路不能重复得分。",
+          "en": "Scoring stops off the road. Hitting the rail breaks the chain. Recovery returns to the last safe gate without rewarding repeated distance."
+        },
+        "beats": [
+          {
+            "zh": "出山廊，读差距",
+            "en": "Read the gap at tunnel exit"
+          },
+          {
+            "zh": "内线抢时或外线控漂",
+            "en": "Cut in or drift wide"
+          },
+          {
+            "zh": "反打回正，追赶幽灵",
+            "en": "Recover grip and chase"
+          }
+        ],
+        "details": [
+          {
+            "x_pct": 15.0,
+            "y_pct": 17.0,
+            "label": {
+              "zh": "山廊暗顶",
+              "en": "Tunnel arch"
+            },
+            "detail": {
+              "zh": "用拱顶把亮处框成出口，岩壁退开后，先看见回头弯，再看见山谷。",
+              "en": "The dark arch frames the sunlit exit. The curve appears before the valley opens up."
+            }
+          },
+          {
+            "x_pct": 62.0,
+            "y_pct": 55.0,
+            "label": {
+              "zh": "外线余量",
+              "en": "Outside margin"
+            },
+            "detail": {
+              "zh": "白线与护栏之间留出可读的间隔。车尾向外甩时，玩家能看到离边界还剩多少路面。",
+              "en": "The visible space between the edge stripe and rail helps the driver measure the remaining margin."
+            }
+          },
+          {
+            "x_pct": 86.0,
+            "y_pct": 60.0,
+            "label": {
+              "zh": "下层公路",
+              "en": "Lower road"
+            },
+            "detail": {
+              "zh": "用树冠和垂直落差隔开上下两层道路。远处的出口可以指路，却不能被误读为捷径。",
+              "en": "Treetops and a steep drop separate the lower exit from the current road so it cannot be mistaken for a shortcut."
+            }
+          }
+        ],
+        "requirements": [
+          "LINE-01",
+          "DUEL-02"
+        ],
+        "diagram": "drift",
+        "prototype_at_s": 16,
+        "prototype_topic": {
+          "zh": "超越幽灵车",
+          "en": "Overtake the ghost"
+        },
+        "concept": "assets/art-r3.webp",
+        "prototype_still": "assets/ridgewind-zone-3.jpg",
+        "figure": "assets/ridgewind-drift.png"
+      },
+      {
+        "slug": "descent",
+        "section": "4.4",
+        "name": {
+          "zh": "下坡决胜",
+          "en": "Final descent"
+        },
+        "theme": {
+          "zh": "末弯与冲线",
+          "en": "The final exit"
+        },
+        "light": {
+          "zh": "山谷余晖",
+          "en": "Late valley light"
+        },
+        "goal": {
+          "zh": "第三段过门时已经知道自己还差什么。前三段都达标就可以专心抢时间，只有两段达标时，末段还得完成一次有效的漂移目标。",
+          "en": "The third split changes the final run. With three sector targets met, chase time. With only two, earn the last drift target without losing the lead."
+        },
+        "staging": {
+          "zh": "近弯先露出来，下一道折返隔着山坡，终点门压在低处。前一弯早回正能给末弯留出横移空间，最后才是恢复抓地、重新给油。",
+          "en": "The first bend is clear, the switchback sits beyond a slope and the finish is low in the valley. An early exit leaves room to move across the road before the last acceleration."
+        },
+        "recovery": {
+          "zh": "车尾过早外抛时保留修正机会。最高奖牌要求先于幽灵冲线并在至少三个不同赛段达标，漏门或切下山坡不能提前完赛。",
+          "en": "Leave room to correct an early throttle mistake. Gold requires beating the ghost and qualifying in at least three sectors. A missed gate or a shortcut cannot finish the race."
+        },
+        "beats": [
+          {
+            "zh": "读第三段成绩",
+            "en": "Check the third split"
+          },
+          {
+            "zh": "给末弯留出车位",
+            "en": "Make room for the last turn"
+          },
+          {
+            "zh": "恢复抓地，全力冲线",
+            "en": "Regain grip and sprint"
+          }
+        ],
+        "details": [
+          {
+            "x_pct": 25.0,
+            "y_pct": 44.0,
+            "label": {
+              "zh": "近弯亮边",
+              "en": "Near bend"
+            },
+            "detail": {
+              "zh": "余晖先打亮近弯护栏，玩家先判断下一脚转向，再抬头找远处的终点。",
+              "en": "Warm light outlines the near rail first. The next steering decision takes priority over the distant finish."
+            }
+          },
+          {
+            "x_pct": 60.0,
+            "y_pct": 42.0,
+            "label": {
+              "zh": "折返公路",
+              "en": "Switchbacks"
+            },
+            "detail": {
+              "zh": "层层折返的公路之间露出山坡，近弯出口与下一次切入的位置可以一起判断。",
+              "en": "Slopes separate the stacked switchbacks, letting the driver read the current exit and the next entry together."
+            }
+          },
+          {
+            "x_pct": 73.0,
+            "y_pct": 43.0,
+            "label": {
+              "zh": "山脚终点",
+              "en": "Finish gantry"
+            },
+            "detail": {
+              "zh": "远处的设施在薄雾里降低对比度，随下降逐渐放大，直到末弯才成为视线中心。",
+              "en": "Haze mutes the distant gantry. It grows through the descent and takes priority only after the final bend."
+            }
+          }
+        ],
+        "requirements": [
+          "MEDAL-01",
+          "COURSE-01"
+        ],
+        "diagram": "experience",
+        "prototype_at_s": 20,
+        "prototype_topic": {
+          "zh": "悬桥争位",
+          "en": "Bridge duel"
+        },
+        "concept": "assets/art-r4.webp",
+        "prototype_still": "assets/ridgewind-zone-4.jpg",
+        "figure": "assets/ridgewind-experience.png"
       }
     ]
   }
