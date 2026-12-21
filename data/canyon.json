@@ -1,0 +1,287 @@
+{
+  "schema": "ue5-game-data/1.0",
+  "task_id": "canyon-grapple-v2",
+  "title": {
+    "zh": "峡谷钩索 · 泄洪逃生",
+    "en": "Sunspire · Flood Escape"
+  },
+  "design": "GDD 03",
+  "scope": "Curated task excerpt. Prototype footage predates this brief. Timed frames illustrate nearby events. No benchmark scores.",
+  "brief": {
+    "zh": "在泄洪封路前穿越五段峡谷。让玩家利用绳长、速度和地形主动选择路线，滑行起跳后在空中换锚，落上撤离台。",
+    "en": "Cross five canyon zones before rising water closes the low road. Use rope constraints, momentum and terrain to let players choose a path, slide into a jump, switch anchors in flight and reach the evacuation platform."
+  },
+  "workspace": {
+    "engine": "Unreal Engine 5.5.4",
+    "template": "Third Person",
+    "target": "Linux Shipping",
+    "public_file_count": 274
+  },
+  "requirement_index": [
+    {
+      "id": "FLOW-01",
+      "topic": {
+        "zh": "开始、撤离与重玩",
+        "en": "Start, escape and replay"
+      }
+    },
+    {
+      "id": "GRAPPLE-01",
+      "topic": {
+        "zh": "瞄准、摆荡与释放",
+        "en": "Aim, swing and release"
+      }
+    },
+    {
+      "id": "TRAVERSE-01",
+      "topic": {
+        "zh": "连续摆荡与空中换锚",
+        "en": "Transfer anchors in mid-air"
+      }
+    },
+    {
+      "id": "ROUTE-01",
+      "topic": {
+        "zh": "路线选择与代价",
+        "en": "Branching routes and trade-offs"
+      }
+    },
+    {
+      "id": "CHECKPOINT-01",
+      "topic": {
+        "zh": "检查点与恢复",
+        "en": "Checkpoints and recovery"
+      }
+    },
+    {
+      "id": "CAMERA-01",
+      "topic": {
+        "zh": "摆荡镜头与落点视野",
+        "en": "Framing the landing"
+      }
+    },
+    {
+      "id": "FEEDBACK-01",
+      "topic": {
+        "zh": "绳索与动作反馈",
+        "en": "Rope and motion feedback"
+      }
+    },
+    {
+      "id": "WORLD-01",
+      "topic": {
+        "zh": "峡谷纵深与地标",
+        "en": "Depth and landmarks"
+      }
+    },
+    {
+      "id": "FLOW-02",
+      "topic": {
+        "zh": "暂停、恢复与退出",
+        "en": "Pause, resume and exit"
+      }
+    },
+    {
+      "id": "DELIVERY-01",
+      "topic": {
+        "zh": "工程、构建与素材来源",
+        "en": "Build and asset provenance"
+      }
+    },
+    {
+      "id": "DELIVERY-02",
+      "topic": {
+        "zh": "整局录像与精彩片段",
+        "en": "Full run and highlights"
+      }
+    },
+    {
+      "id": "ARC-01",
+      "topic": {
+        "zh": "五段路线与节奏",
+        "en": "Five connected zones"
+      }
+    },
+    {
+      "id": "FLOOD-01",
+      "topic": {
+        "zh": "水位预警与高低路",
+        "en": "Flood warnings and path choices"
+      }
+    },
+    {
+      "id": "CARRIER-01",
+      "topic": {
+        "zh": "移动吊架与挂接时机",
+        "en": "Moving cranes and hook timing"
+      }
+    },
+    {
+      "id": "SLIDE-01",
+      "topic": {
+        "zh": "滑行蓄速与起跳",
+        "en": "Slide momentum into a jump"
+      }
+    },
+    {
+      "id": "BRIDGE-01",
+      "topic": {
+        "zh": "桥面失稳与坍塌",
+        "en": "Bridge failure and collapse"
+      }
+    },
+    {
+      "id": "ESCAPE-01",
+      "topic": {
+        "zh": "组合动作与落台撤离",
+        "en": "Finish the traversal sequence"
+      }
+    }
+  ],
+  "reference": {
+    "build": "V2",
+    "platform": "Linux / Vulkan / RTX 3090",
+    "input": "Automated X11 keyboard and mouse",
+    "video": "assets/canyon.mp4",
+    "chapters": [
+      {
+        "start_s": 0,
+        "end_s": 7,
+        "topic": {
+          "zh": "营地首摆",
+          "en": "First swing"
+        },
+        "related_requirement": "GRAPPLE-01"
+      },
+      {
+        "start_s": 7,
+        "end_s": 13,
+        "topic": {
+          "zh": "赶在涨水前",
+          "en": "Beat the flood"
+        },
+        "related_requirement": "FLOOD-01"
+      },
+      {
+        "start_s": 13,
+        "end_s": 19,
+        "topic": {
+          "zh": "抓取移动吊架",
+          "en": "Catch the crane"
+        },
+        "related_requirement": "CARRIER-01"
+      },
+      {
+        "start_s": 19,
+        "end_s": 24,
+        "topic": {
+          "zh": "离开索桥",
+          "en": "Leave the bridge"
+        },
+        "related_requirement": "BRIDGE-01"
+      },
+      {
+        "start_s": 24,
+        "end_s": 33,
+        "topic": {
+          "zh": "换锚撤离",
+          "en": "Transfer and escape"
+        },
+        "related_requirement": "ESCAPE-01"
+      }
+    ],
+    "sampled_events": [
+      {
+        "action": {
+          "zh": "滑行",
+          "en": "Slide"
+        },
+        "game_clock_s": 199.91,
+        "event": "slide_start",
+        "forward_axis_m_s": 6.499,
+        "vertical_m_s": 0.0,
+        "on_ground": true,
+        "illustrative_frame_s": 25.29,
+        "frame": "assets/canyon-step-0.jpg"
+      },
+      {
+        "action": {
+          "zh": "挂接",
+          "en": "Latch"
+        },
+        "game_clock_s": 201.686,
+        "event": "linked",
+        "forward_axis_m_s": 15.791,
+        "vertical_m_s": 2.962,
+        "on_ground": false,
+        "illustrative_frame_s": 27.04,
+        "frame": "assets/canyon-step-1.jpg"
+      },
+      {
+        "action": {
+          "zh": "松手",
+          "en": "Release"
+        },
+        "game_clock_s": 203.164,
+        "event": "release",
+        "forward_axis_m_s": 20.272,
+        "vertical_m_s": 10.391,
+        "on_ground": false,
+        "illustrative_frame_s": 28.52,
+        "frame": "assets/canyon-step-2.jpg"
+      },
+      {
+        "action": {
+          "zh": "换锚",
+          "en": "Transfer"
+        },
+        "game_clock_s": 203.49,
+        "event": "linked",
+        "forward_axis_m_s": 20.272,
+        "vertical_m_s": 5.008,
+        "on_ground": false,
+        "illustrative_frame_s": 28.967,
+        "frame": "assets/canyon-step-3.jpg"
+      },
+      {
+        "action": {
+          "zh": "撤离",
+          "en": "Escape"
+        },
+        "game_clock_s": 206.325,
+        "event": "victory",
+        "forward_axis_m_s": 0.0,
+        "vertical_m_s": 0.0,
+        "on_ground": true,
+        "illustrative_frame_s": 31.99,
+        "frame": "assets/canyon-step-4.jpg"
+      }
+    ],
+    "comparison": "assets/canyon-compare.mp4",
+    "outcomes": [
+      {
+        "attempt": "A",
+        "result": "victory",
+        "events": [
+          "hook",
+          "release",
+          "transfer",
+          "landing",
+          "victory"
+        ]
+      },
+      {
+        "attempt": "B",
+        "result": "recovery",
+        "events": [
+          "hook",
+          "release",
+          "transfer",
+          "impact",
+          "fall",
+          "recovery"
+        ]
+      }
+    ]
+  }
+}

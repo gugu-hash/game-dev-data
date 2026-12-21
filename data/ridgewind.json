@@ -1,0 +1,314 @@
+{
+  "schema": "ue5-game-data/1.0",
+  "task_id": "ridgewind-drift-v2",
+  "title": {
+    "zh": "雾岭对决 · 山路漂移",
+    "en": "Ridgewind Drift"
+  },
+  "design": "GDD 03",
+  "scope": "Curated task excerpt. Prototype footage predates this brief. Timed frames illustrate nearby events. No benchmark scores.",
+  "brief": {
+    "zh": "在四段相连的山路上追赶固定配速的幽灵车。玩家要在省时的内线和更有漂移收益的外线间取舍，同时争取时间和技巧成绩。",
+    "en": "Chase a fixed-pace ghost through four linked mountain sectors. Balance a faster inside line against higher-scoring outside drifts to beat the clock and meet the style targets."
+  },
+  "workspace": {
+    "engine": "Unreal Engine 5.5.4",
+    "template": "Vehicle Advanced",
+    "target": "Linux Shipping",
+    "public_file_count": 339
+  },
+  "requirement_index": [
+    {
+      "id": "BOOT-01",
+      "topic": {
+        "zh": "启动与首步引导",
+        "en": "Launch and onboarding"
+      }
+    },
+    {
+      "id": "DRIVE-01",
+      "topic": {
+        "zh": "车辆操控与输入响应",
+        "en": "Driving inputs"
+      }
+    },
+    {
+      "id": "DRIFT-01",
+      "topic": {
+        "zh": "有效漂移与计分边界",
+        "en": "Valid drift conditions"
+      }
+    },
+    {
+      "id": "DRIFT-02",
+      "topic": {
+        "zh": "持续漂移与连击成长",
+        "en": "Sustained slides and chains"
+      }
+    },
+    {
+      "id": "DRIFT-03",
+      "topic": {
+        "zh": "失控断链与原因提示",
+        "en": "Break a chain and explain why"
+      }
+    },
+    {
+      "id": "COURSE-01",
+      "topic": {
+        "zh": "四段连续山道",
+        "en": "Four connected sectors"
+      }
+    },
+    {
+      "id": "COURSE-02",
+      "topic": {
+        "zh": "过门顺序与进度",
+        "en": "Ordered gates and progress"
+      }
+    },
+    {
+      "id": "COURSE-03",
+      "topic": {
+        "zh": "碰撞与安全恢复",
+        "en": "Collision and safe recovery"
+      }
+    },
+    {
+      "id": "FLOW-01",
+      "topic": {
+        "zh": "计时、完赛与超时",
+        "en": "Race timing and timeout"
+      }
+    },
+    {
+      "id": "FLOW-02",
+      "topic": {
+        "zh": "重试、恢复、暂停与退出",
+        "en": "Restart, recover, pause and exit"
+      }
+    },
+    {
+      "id": "HUD-01",
+      "topic": {
+        "zh": "驾驶信息与弯道指引",
+        "en": "HUD and turn guidance"
+      }
+    },
+    {
+      "id": "FEEDBACK-01",
+      "topic": {
+        "zh": "车辆与赛事视听反馈",
+        "en": "Driving and event feedback"
+      }
+    },
+    {
+      "id": "CAMERA-01",
+      "topic": {
+        "zh": "追尾镜头与前方视野",
+        "en": "Chase camera visibility"
+      }
+    },
+    {
+      "id": "ART-01",
+      "topic": {
+        "zh": "山路美术与车辆尺度",
+        "en": "Art direction and scale"
+      }
+    },
+    {
+      "id": "DOC-01",
+      "topic": {
+        "zh": "源码、构建与素材来源",
+        "en": "Build and asset provenance"
+      }
+    },
+    {
+      "id": "MEDIA-01",
+      "topic": {
+        "zh": "同版连续实机录像",
+        "en": "Continuous gameplay capture"
+      }
+    },
+    {
+      "id": "DUEL-01",
+      "topic": {
+        "zh": "固定配速的幽灵车",
+        "en": "Fixed-pace ghost"
+      }
+    },
+    {
+      "id": "DUEL-02",
+      "topic": {
+        "zh": "实时差距与分段成绩",
+        "en": "Live gap and sector splits"
+      }
+    },
+    {
+      "id": "LINE-01",
+      "topic": {
+        "zh": "内线省时与外线奖励",
+        "en": "Inside and outside lines"
+      }
+    },
+    {
+      "id": "MEDAL-01",
+      "topic": {
+        "zh": "最高奖牌的双重条件",
+        "en": "Dual medal conditions"
+      }
+    }
+  ],
+  "reference": {
+    "build": "V2",
+    "platform": "Linux / Vulkan / RTX 3090",
+    "input": "Automated X11 keyboard",
+    "video": "assets/ridgewind.mp4",
+    "chapters": [
+      {
+        "start_s": 0,
+        "end_s": 12,
+        "topic": {
+          "zh": "连续反打",
+          "en": "Countersteer"
+        },
+        "related_requirement": "DRIFT-01"
+      },
+      {
+        "start_s": 12,
+        "end_s": 16,
+        "topic": {
+          "zh": "林间外线",
+          "en": "Forest drift"
+        },
+        "related_requirement": "LINE-01"
+      },
+      {
+        "start_s": 16,
+        "end_s": 20,
+        "topic": {
+          "zh": "超越幽灵车",
+          "en": "Overtake the ghost"
+        },
+        "related_requirement": "DUEL-02"
+      },
+      {
+        "start_s": 20,
+        "end_s": 23,
+        "topic": {
+          "zh": "悬桥争位",
+          "en": "Bridge duel"
+        },
+        "related_requirement": "COURSE-01"
+      },
+      {
+        "start_s": 23,
+        "end_s": 27,
+        "topic": {
+          "zh": "冲线结算",
+          "en": "Finish and medal"
+        },
+        "related_requirement": "MEDAL-01"
+      }
+    ],
+    "sampled_events": [
+      {
+        "action": {
+          "zh": "起漂",
+          "en": "Initiate"
+        },
+        "game_clock_s": 11.6982,
+        "road_distance_m": 303.369,
+        "speed_kmh": 86.07,
+        "slip_deg": -4.89,
+        "front_wheel_deg": 6.24,
+        "handbrake": true,
+        "illustrative_frame_s": 1.31,
+        "frame": "assets/ridgewind-step-0.jpg"
+      },
+      {
+        "action": {
+          "zh": "反打",
+          "en": "Correct"
+        },
+        "game_clock_s": 12.3997,
+        "road_distance_m": 318.26,
+        "speed_kmh": 76.28,
+        "slip_deg": -24.02,
+        "front_wheel_deg": 6.54,
+        "handbrake": false,
+        "illustrative_frame_s": 1.81,
+        "frame": "assets/ridgewind-step-1.jpg"
+      },
+      {
+        "action": {
+          "zh": "侧滑",
+          "en": "Slide"
+        },
+        "game_clock_s": 12.7994,
+        "road_distance_m": 326.0,
+        "speed_kmh": 71.37,
+        "slip_deg": -27.86,
+        "front_wheel_deg": -11.27,
+        "handbrake": false,
+        "illustrative_frame_s": 2.41,
+        "frame": "assets/ridgewind-step-2.jpg"
+      },
+      {
+        "action": {
+          "zh": "回正",
+          "en": "Recover"
+        },
+        "game_clock_s": 13.9973,
+        "road_distance_m": 348.112,
+        "speed_kmh": 72.1,
+        "slip_deg": 0.08,
+        "front_wheel_deg": -3.55,
+        "handbrake": false,
+        "illustrative_frame_s": 3.61,
+        "frame": "assets/ridgewind-step-3.jpg"
+      },
+      {
+        "action": {
+          "zh": "反向弯",
+          "en": "Reverse bend"
+        },
+        "game_clock_s": 20.6532,
+        "road_distance_m": 499.666,
+        "speed_kmh": 80.98,
+        "slip_deg": 20.93,
+        "front_wheel_deg": 7.7,
+        "handbrake": false,
+        "illustrative_frame_s": 10.24,
+        "frame": "assets/ridgewind-step-4.jpg"
+      }
+    ],
+    "comparison": "assets/ridgewind-compare.mp4",
+    "outcomes": [
+      {
+        "attempt": "grip",
+        "finish_time": "03:59.93",
+        "style_points": 0,
+        "sectors_on_target": 0,
+        "medal": "silver",
+        "frame": "assets/result-grip.jpg"
+      },
+      {
+        "attempt": "cautious",
+        "finish_time": "04:21.29",
+        "style_points": 2951,
+        "sectors_on_target": 4,
+        "medal": "silver",
+        "frame": "assets/result-cautious.jpg"
+      },
+      {
+        "attempt": "balanced",
+        "finish_time": "04:13.58",
+        "style_points": 3009,
+        "sectors_on_target": 4,
+        "medal": "gold",
+        "frame": "assets/result-balanced.jpg"
+      }
+    ]
+  }
+}
