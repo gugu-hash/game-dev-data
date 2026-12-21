@@ -1,12 +1,12 @@
 {
-  "schema": "ue5-game-data/1.0",
+  "schema": "game-dev-data/1.0",
   "task_id": "ridgewind-drift-v2",
   "title": {
     "zh": "雾岭对决 · 山路漂移",
     "en": "Ridgewind Drift"
   },
   "design": "GDD 03",
-  "scope": "Curated task excerpt. Prototype footage predates this brief. Timed frames illustrate nearby events. No benchmark scores.",
+  "scope": "Selected game development data. The reference footage predates this brief. Frames illustrate nearby gameplay events.",
   "brief": {
     "zh": "在四段相连的山路上追赶固定配速的幽灵车。玩家要在省时的内线和更有漂移收益的外线间取舍，同时争取时间和技巧成绩。",
     "en": "Chase a fixed-pace ghost through four linked mountain sectors. Balance a faster inside line against higher-scoring outside drifts to beat the clock and meet the style targets."

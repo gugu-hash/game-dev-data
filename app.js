@@ -87,11 +87,11 @@ if(master){
  });
  const btn=$('[data-share]');
  btn.onclick=async()=>{
-  const link=new URL(location.href);
+  const link=new URL($('link[rel=canonical]').href);
   link.hash='';link.search='';link.pathname=link.pathname.replace(/index\.html$/,'');
   try{
    await navigator.clipboard.writeText(link.href);
-   $('#notice').textContent=zh?'题目链接已复制':'Link copied';
+   $('#notice').textContent=zh?'案例链接已复制':'Link copied';
    setTimeout(()=>$('#notice').textContent='',2500)
   }catch{window.prompt(zh?'复制链接':'Copy link',link.href)}
  };

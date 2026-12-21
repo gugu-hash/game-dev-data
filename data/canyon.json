@@ -1,12 +1,12 @@
 {
-  "schema": "ue5-game-data/1.0",
+  "schema": "game-dev-data/1.0",
   "task_id": "canyon-grapple-v2",
   "title": {
     "zh": "峡谷钩索 · 泄洪逃生",
     "en": "Sunspire · Flood Escape"
   },
   "design": "GDD 03",
-  "scope": "Curated task excerpt. Prototype footage predates this brief. Timed frames illustrate nearby events. No benchmark scores.",
+  "scope": "Selected game development data. The reference footage predates this brief. Frames illustrate nearby gameplay events.",
   "brief": {
     "zh": "在泄洪封路前穿越五段峡谷。让玩家利用绳长、速度和地形主动选择路线，滑行起跳后在空中换锚，落上撤离台。",
     "en": "Cross five canyon zones before rising water closes the low road. Use rope constraints, momentum and terrain to let players choose a path, slide into a jump, switch anchors in flight and reach the evacuation platform."
