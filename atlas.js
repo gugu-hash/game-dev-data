@@ -12,6 +12,7 @@
   d.level_design.stages.forEach((s,i)=>entry.set(k+'-'+s.slug,{k,s,i,d}));
  }
  let current=hub.dataset.default,mode='concept',chosen=0;
+ const tc=t=>[Math.floor(t/60),Math.floor(t%60)].map(n=>String(n).padStart(2,'0')).join(':');
  const one=x=>$(x,hub),many=x=>all(x,hub);
  const photo=one('.photo img');
  const controls=one('.callouts');
@@ -37,8 +38,11 @@
  function focusImage(){
   const {s,i,k}=entry.get(current);
   const foto=mode==='concept',drawing=mode==='figure';
-  const credit=foto?(zh?'AI 概念图':'AI concept art'):drawing?(zh?'GDD 03 原图':'Original GDD 03'):(zh?'V2 原型实机':'V2 prototype');
-  const url=root+(foto?s.concept:drawing?s.figure:s.prototype_still);
+  const markedStill=s.annotation_source==='prototype_still';
+  const credit=drawing?(zh?'设计原图':'Design diagram'):foto&&!markedStill?(zh?'AI 概念图':'AI concept art'):entry.get(current).d.reference.build+(zh?' 实机':' gameplay');
+  const url=root+(foto?s[s.annotation_source]:drawing?s.figure:s.prototype_still);
+  one('[data-lens=concept]').textContent=markedStill?(zh?'实机标注':'Annotated'):(zh?'概念图':'Concept');
+  one('[data-lens=still]').textContent=markedStill?(zh?'原始帧':'Still'):(zh?'实机帧':'Game frame');
   active('[data-lens]',el=>el.dataset.lens===mode);
   one('.credit').textContent=credit;
   targets.hidden=!foto||hidePins;pinButton.hidden=!foto;
@@ -62,11 +66,11 @@
  function paint(id){
   const {s,d,k,i}=entry.get(id);
   current=id;chosen=0;
-  hub.classList.toggle('canyon',k==='canyon');hub.classList.toggle('ridgewind',k==='ridgewind');
+  for(const key of Object.keys(samples))hub.classList.toggle(key,key===k);
   active('[data-game]',el=>el.dataset.game===k);
   many('[data-line]').forEach(el=>{el.hidden=el.dataset.line!==k});
   active('[data-stop]',el=>el.dataset.stop===id);
-  if(!hub.dataset.id)one('h2').textContent=k==='canyon'?(zh?'关卡设计':'Level design'):(zh?'赛道设计':'Track design');
+  if(!hub.dataset.id)one('h2').textContent=k!=='ridgewind'?(zh?'关卡设计':'Level design'):(zh?'赛道设计':'Track design');
   one('.pageNo').textContent='GDD　§ '+s.section;
   one('.stagename').textContent=t(s.name);
   one('.themes b').textContent=t(s.theme);
@@ -90,7 +94,7 @@
    label.append(badge,document.createTextNode(t(note.label)));
    controls.append(label);holder.append(pin);targets.append(holder);
   });
-  const tcode='00:'+String(s.prototype_at_s).padStart(2,'0');
+  const tcode=tc(s.prototype_at_s);
   one('[data-play-scene] span').textContent=(zh?'实机 ':'Play ')+tcode;
   one('[data-play-scene]').title=t(s.prototype_topic);
   one('.booklink').href=path+k+'/gdd/'+local+'#'+s.slug;
@@ -133,7 +137,7 @@
    v.controls=true;v.playsInline=true;v.src=root+d.reference.video;
    const at=s.prototype_at_s;
    v.currentTime=at;
-   const title=(zh?'V2 原型实机':'V2 prototype')+'　/　'+t(s.prototype_topic)+'　·　00:'+String(at).padStart(2,'0');
+   const title=d.reference.build+'　/　'+t(s.prototype_topic)+'　·　'+tc(at);
    reveal(title,v);play(v);
   }
  });

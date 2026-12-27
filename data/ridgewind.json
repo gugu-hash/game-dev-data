@@ -1,12 +1,12 @@
 {
-  "schema": "game-dev-data/1.1",
+  "schema": "game-dev-data/1.2",
   "task_id": "ridgewind-drift-v2",
   "title": {
     "zh": "雾岭对决 · 山路漂移",
     "en": "Ridgewind Drift"
   },
-  "design": "GDD 03",
-  "scope": "Selected game development data. The reference footage predates this brief. Frames illustrate nearby gameplay events.",
+  "design": "Design 02 / public selection",
+  "scope": "Selected task material and observations from an earlier prototype. The edited video illustrates gameplay and is not a qualification run of the revised brief.",
   "brief": {
     "zh": "在四段相连的山路上追赶固定配速的幽灵车。玩家要在省时的内线和更有漂移收益的外线间取舍，同时争取时间和技巧成绩。",
     "en": "Chase a fixed-pace ghost through four linked mountain sectors. Balance a faster inside line against higher-scoring outside drifts to beat the clock and meet the style targets."
@@ -15,7 +15,7 @@
     "engine": "Unreal Engine 5.5.4",
     "template": "Vehicle Advanced",
     "target": "Linux Shipping",
-    "public_file_count": 339
+    "public_file_count": 349
   },
   "requirement_index": [
     {
@@ -105,8 +105,8 @@
     {
       "id": "CAMERA-01",
       "topic": {
-        "zh": "追尾镜头与前方视野",
-        "en": "Chase camera visibility"
+        "zh": "追车镜头",
+        "en": "Chase camera"
       }
     },
     {
@@ -312,12 +312,12 @@
     ]
   },
   "level_design": {
-    "source": "GDD 03, section 4. Edited bilingual excerpts. Art callouts added for this presentation.",
-    "media": "AI concept illustrations added after the brief. Prototype images and timecodes refer to the earlier V2 build and illustrate related actions, not identical layouts. Coordinates use percentages from the upper-left of each uncropped concept.",
+    "source": "Lead design, section 05. Editorial summaries and annotations.",
+    "media": "Coordinates are percentages measured from the upper left of annotation_source. Stills, clips and game clocks belong to the earlier prototype. Concept images are AI illustrations.",
     "stages": [
       {
         "slug": "ridge",
-        "section": "4.1",
+        "section": "5.2",
         "name": {
           "zh": "山脊高速弯",
           "en": "Open ridge"
@@ -406,11 +406,12 @@
         },
         "concept": "assets/art-r1.webp",
         "prototype_still": "assets/ridgewind-zone-1.jpg",
-        "figure": "assets/ridgewind-route.png"
+        "figure": "assets/ridgewind-route.png",
+        "annotation_source": "concept"
       },
       {
         "slug": "pines",
-        "section": "4.2",
+        "section": "5.3",
         "name": {
           "zh": "松林组合弯",
           "en": "Pine switchbacks"
@@ -499,11 +500,12 @@
         },
         "concept": "assets/art-r2.webp",
         "prototype_still": "assets/ridgewind-zone-2.jpg",
-        "figure": "assets/ridgewind-route.png"
+        "figure": "assets/ridgewind-route.png",
+        "annotation_source": "concept"
       },
       {
         "slug": "hairpin",
-        "section": "4.3",
+        "section": "5.4",
         "name": {
           "zh": "临崖发卡",
           "en": "Cliff hairpin"
@@ -592,11 +594,12 @@
         },
         "concept": "assets/art-r3.webp",
         "prototype_still": "assets/ridgewind-zone-3.jpg",
-        "figure": "assets/ridgewind-drift.png"
+        "figure": "assets/ridgewind-drift.png",
+        "annotation_source": "concept"
       },
       {
         "slug": "descent",
-        "section": "4.4",
+        "section": "5.5",
         "name": {
           "zh": "下坡决胜",
           "en": "Final descent"
@@ -685,8 +688,213 @@
         },
         "concept": "assets/art-r4.webp",
         "prototype_still": "assets/ridgewind-zone-4.jpg",
-        "figure": "assets/ridgewind-experience.png"
+        "figure": "assets/ridgewind-experience.png",
+        "annotation_source": "concept"
       }
+    ],
+    "cover_concept": "assets/art-r3.webp"
+  },
+  "query": {
+    "zh_excerpt": "请基于随附的 UE 5.5.4 Vehicle Advanced 工程，开发原创 3D 街机竞速游戏《雾岭对决》。玩家用键盘驾驶赛车，从山脊出发，穿过松林和临崖发卡弯，沿连续下坡路段驶向谷底终点。全程分为四段，掌握基本操作后，首次完赛预计需要 4–6 分钟的实际驾驶时间。\n\n这场比赛的核心是竞速与漂移之间的取舍。玩家可以选择较短的路线争取时间，也可以沿弯道外侧维持受控漂移，获得额外分数。每完成一个赛段，玩家都可以根据漂移成绩和自己与幽灵车的时间差，调整下一段的走线。幽灵车与玩家同时出发，两车可以相互穿过。它每局都按相同的节奏加速、制动和过弯，方便玩家比较不同走线的效果。\n\n只要在时限内依次通过各计时点，即使全程没有漂移也能取得完赛成绩。要获得最高奖牌，玩家须在同一场比赛中先于幽灵车冲线，并在至少三个不同赛段达到赛前公布的漂移目标。\n\n请保留现有的 Chaos 车辆模拟和实时操控，完成整条赛道、赛事规则、视听表现及界面。玩家从发车到冲线应能连续驾驶，失误后可安全返回赛道，完赛或超时后可查看成绩并重新挑战。\n\n技术方案由开发团队决定。请交付可编辑工程和面向 Linux x86_64 的 Shipping 包，附上构建、运行及素材授权说明。请使用键盘实际驾驶，连续录制该交付版本的比赛画面和声音。",
+    "en_summary": "Build an arcade descent across four mountain sectors. The ghost repeats the same pace. A clean finish needs every checkpoint before timeout. For the top medal, finish ahead of the ghost and meet the announced drift target in at least three distinct sectors in one run. Target 4–6 minutes of driving.\n\nRetain real-time Chaos vehicle handling. Deliver the editable project and Linux x86-64 Shipping build with instructions, asset credits and continuous footage with audio from a keyboard-driven race."
+  },
+  "design_documents": {
+    "layers": [
+      [
+        {
+          "title": {
+            "zh": "从山脊到谷底",
+            "en": "From ridgeline to valley floor"
+          },
+          "body": {
+            "zh": "比赛从山脊出发，沿封闭的山路穿过松林和临崖折返弯，最后在谷底冲线。幽灵车与玩家同时发车，沿途演示一套可以反复比较的跑法。初次参赛时，玩家可以先减速抓地过弯，熟悉路线后再挑选值得起漂的弯道。",
+            "en": "The race starts on the ridge and descends a closed mountain road through pine forest and cliffside hairpins to the valley floor. A ghost starts alongside the player and repeats a consistent run. New drivers can brake early and use grip until they know which corners are worth sliding through."
+          },
+          "file": "GDD.md"
+        },
+        {
+          "title": {
+            "zh": "同一弯道的两条走线",
+            "en": "Two lines through a hairpin"
+          },
+          "body": {
+            "zh": "在同一个发卡弯，贴近弯心有机会缩短路线，提早回正加速。沿外线维持受控漂移可以争取额外分数，代价是出弯速度可能下降，车尾也更靠近护栏。弯道宽度、车辆响应与外线加成要一起调校，让领先和落后时的选择都有意义。",
+            "en": "A tight line can shorten the path and let the driver accelerate sooner. A controlled slide around the outside earns a bonus but can cost exit speed and brings the rear closer to the rail. Corner width, steering response and the bonus need to work together so the decision changes with the race."
+          },
+          "file": "GDD.md"
+        },
+        {
+          "title": {
+            "zh": "第三计时点后的策略",
+            "en": "A decision at the third split"
+          },
+          "body": {
+            "zh": "进入最后一段时，如果领先幽灵车却只有两段漂移达标，玩家还要在擅长的弯道争取外线加成，再尽早回正保住优势。如果前三段已经全部达标却仍然落后，同一处弯道就更适合收紧走线，优先提高出弯速度。",
+            "en": "A driver ahead of the ghost with only two drift targets met still needs a third. A familiar corner is a chance to earn the outside bonus and straighten up before the lead disappears. A driver behind with all three targets met has a different priority at that same corner, taking a tight line for a faster exit."
+          },
+          "file": "GDD.md"
+        },
+        {
+          "title": {
+            "zh": "一次撞车，两种失误",
+            "en": "Two reasons for hitting the rail"
+          },
+          "body": {
+            "zh": "制动太晚，刚开始转向时就能感到车辆沿较大的弧线向外推。反打不足，车头可能已经指向出口，车尾却还在向护栏靠近。玩家应能从弯中看到的车身姿态和路缘位置，判断下一次是提前减速，还是更早修正侧滑。",
+            "en": "Late braking sends the car wide as soon as it turns in. With too little countersteer, the nose may already point at the exit while the rear keeps sliding towards the rail. The position of the car against the verge should tell a returning driver whether to brake sooner or correct the slide earlier."
+          },
+          "file": "GDD.md"
+        }
+      ],
+      [
+        {
+          "title": {
+            "zh": "制动、起漂与反打",
+            "en": "Braking, initiation and countersteer"
+          },
+          "body": {
+            "zh": "山脊首弯给玩家留出两种尝试的空间。提前按 S 制动可以保持抓地过弯，转弯时按空格拉手刹则可让车尾向外摆出。进入侧滑后，用 A 或 D 向弯外反打方向，配合给油和收油，控制旋转幅度、出弯位置和速度。",
+            "en": "The first bend has room to try two approaches. Brake early with S to hold grip, or use the spacebar as a handbrake while turning to bring the rear out. Once the car slides, countersteer with A or D and modulate the throttle to control rotation, exit position and speed."
+          },
+          "file": "01-Driving.md"
+        },
+        {
+          "title": {
+            "zh": "有效漂移与外线加成",
+            "en": "Valid drift distance and the outside bonus"
+          },
+          "body": {
+            "zh": "只有在可行驶路面上达到有效车速、保持可控侧滑并沿赛道前进，新增的行驶距离才计入漂移成绩。比较内外线时，两次都要完成有效漂移，才能分清多走一段路产生的基础分和外线加成。撞上护栏会中断连击。",
+            "en": "Drift points accrue over new forward distance on the road, at sufficient speed and within a controllable slip angle. Comparing two valid drifts through the same corner separates points for the longer path from the outside-line bonus. Hitting the rail breaks the combo."
+          },
+          "file": "02-Drift.md"
+        },
+        {
+          "title": {
+            "zh": "四个赛段的驾驶任务",
+            "en": "Four sectors, four driving challenges"
+          },
+          "body": {
+            "zh": "山脊的高速宽弯让玩家熟悉车宽和转向响应，松林里的连续弯要求提前安排下一次换向。临崖发卡把内外线的取舍摆到眼前，最后的连续下坡则留给玩家追回时间或补足达标段数。经过中间计时点时，车辆继续行驶，计时不中断。",
+            "en": "A wide ridge bend gives drivers room to learn the car’s width and steering. Linked turns in the pines demand preparation for the next change of direction. Cliffside hairpins reward careful line choice, and the last descent offers time to catch up or meet another target. The clock runs through every split."
+          },
+          "file": "03-Course.md"
+        },
+        {
+          "title": {
+            "zh": "固定配速的幽灵车",
+            "en": "A fixed-pace ghost"
+          },
+          "body": {
+            "zh": "幽灵车在直道加速，在发卡弯前制动。每局取相同的比赛时刻，它都应出现在山路的同一位置。玩家停车时它继续前进，被超越时也不主动追赶。两车可以相互穿过，玩家换线时不会被挤开，能直接比较前后两次出弯的差距。",
+            "en": "The ghost accelerates on straights and brakes before hairpins. At the same race time it occupies the same position on every run. It keeps going if the player stops and never speeds up to chase them. The cars can pass through each other, so drivers can compare exits without being pushed off line."
+          },
+          "file": "04-Ghost.md"
+        },
+        {
+          "title": {
+            "zh": "赛道恢复与整局重试",
+            "en": "Recovering or restarting"
+          },
+          "body": {
+            "zh": "赛车撞上护栏翻倒在路面上，按 Backspace 可原地扶正并清空车速。冲下悬崖时，按 F 返回当前赛段的安全位置，保留已完成的分段成绩，比赛计时继续，幽灵车照常前进。若要消除失误造成的时间损失，按 R 从起点重新发车。",
+            "en": "Backspace rights an overturned car in place and clears its speed. After a fall, F returns it to a safe position in the current sector. Completed splits stand while the clock and ghost keep moving. R restarts the entire run at the line, erasing the time lost to the mistake."
+          },
+          "file": "05-Race.md"
+        },
+        {
+          "title": {
+            "zh": "完赛与最高奖牌",
+            "en": "Finishing and winning the top medal"
+          },
+          "body": {
+            "zh": "在时限内依次通过三个中间计时点并冲线，即使没有漂移也能完赛。最高奖牌还要求同一局严格快于幽灵车，并在至少三个不同赛段达到各自的漂移目标。平局不算领先，某一段的超额漂移分也不能用来补另一段的缺口。",
+            "en": "Passing the three splits in order and finishing within the time limit earns a result even without drifting. The top medal requires beating the ghost outright and meeting drift targets in at least three different sectors in the same run. A tie does not count, and surplus points cannot carry to another sector."
+          },
+          "file": "06-Results.md"
+        },
+        {
+          "title": {
+            "zh": "美术方向与山路视距",
+            "en": "Art direction and sightlines"
+          },
+          "body": {
+            "zh": "山脊上能望见谷底，进入松林后树线收拢，驶出林区时护栏外露出下一层公路。上下两层路面同框时，要看得出上层路基如何接入山体，也要分清下层出口与眼前的路肩，避免把远处的弯道误认成近处能驶入的岔路。",
+            "en": "The valley is visible from the ridge, disappears behind the trees and reappears as a ribbon of road below the rail. When two levels share the frame, the upper roadbed needs a clear connection to the hillside. Distinguish the lower exit from the near shoulder so it cannot be mistaken for a turnoff."
+          },
+          "file": "01-Art.md"
+        },
+        {
+          "title": {
+            "zh": "侧滑时的追车镜头",
+            "en": "Framing a slide"
+          },
+          "body": {
+            "zh": "发卡弯中，车头可能已经转向出口，赛车却仍向弯外滑行。镜头要为外摆的车尾留出空间，同时保留车身轮廓、外侧路缘和弯道出口。连续换向时，玩家在驶出前一弯前就能看见下一弯的入口，微调方向也不会让画面来回晃动。",
+            "en": "In a hairpin the nose can point towards the exit while the car is still sliding outwards. Leave room for the tail and keep the car, outside edge and exit in view together. In linked bends, the next entry should appear before the car clears the first bend, with a steady view through small steering corrections."
+          },
+          "file": "02-Feedback.md"
+        },
+        {
+          "title": {
+            "zh": "赛前信息与比赛时钟",
+            "en": "Two clocks on the grid"
+          },
+          "body": {
+            "zh": "赛前准备界面分别列出比赛时限与幽灵车目标时间，让玩家知道最晚何时必须冲线，以及要跑多快才能领先。四段漂移目标、外线加成和奖牌条件也在发车前公布。即使幽灵车已经冲线，时限尚未用完的玩家仍能完成比赛。",
+            "en": "The grid shows both the race limit and the ghost’s target time. Drivers can see how long they have to finish and what it takes to win on time. All four drift targets, the outside bonus and medal conditions appear before launch. The player can still finish after the ghost if time remains."
+          },
+          "file": "03-Interface.md"
+        }
+      ],
+      [
+        {
+          "title": {
+            "zh": "实时操控与赛事系统",
+            "en": "Live controls and race systems"
+          },
+          "body": {
+            "zh": "保留现有的实时车辆模拟，由开发团队决定按键响应、轮胎参数、驾驶辅助强度和漂移计分曲线。无论采用哪种实现，玩家都能在相近的入弯速度下，通过反打和收油改变驶出位置。赛事系统还要能独立记录每段成绩与全程用时。",
+            "en": "Keep the existing live vehicle simulation. The team chooses input response, tyre tuning, assist strength and the drift scoring curve. At comparable entry speeds, countersteering and lifting off must let the driver change the exit line. The race system tracks individual sectors and total time separately."
+          },
+          "file": "GDD.md"
+        }
+      ],
+      [
+        {
+          "title": {
+            "zh": "车辆基础与赛道制作",
+            "en": "Vehicle foundation and track production"
+          },
+          "body": {
+            "zh": "起步工程保留两类车辆、轮组、输入、相机、原地扶正和两张样例地图。开发团队在此基础上调校赛车，制作四段山路，补齐安全恢复、整局重试和赛事界面。发行包启动后直接进入赛前准备，原有样例地图留在工程中供对照。",
+            "en": "The starting project retains two vehicle types, wheels, controls, cameras, self-righting and two sample maps. The team tunes the car and builds the four sectors, safe recovery, restart and race interface. The release opens on race preparation, with the original maps available in the project for comparison."
+          },
+          "file": "Delivery.md"
+        },
+        {
+          "title": {
+            "zh": "可复现的比赛版本",
+            "en": "A reproducible race build"
+          },
+          "body": {
+            "zh": "提交可编辑工程，从干净的工程目录构建 Linux 发行包，保留构建与启动命令、日志和复现条件。列明已有功能与新增内容，附素材来源、许可和改动。用构建标识和包文件摘要把每场实机录像对应到当时驾驶的版本。",
+            "en": "Provide the editable project and a Linux release from a clean build. Retain commands, logs and launch conditions. Distinguish inherited features from additions and document asset sources, licences and changes. Link each race recording to its build identifier and package digests."
+          },
+          "file": "Delivery.md"
+        },
+        {
+          "title": {
+            "zh": "比赛记录与有效驾驶时间",
+            "en": "Race footage and active driving time"
+          },
+          "body": {
+            "zh": "在发行包里用键盘实际驾驶，连续录制画面和声音，同步保留输入与分段成绩。核对首次完赛约 4–6 分钟的设计目标时，单独统计有效驾驶时间，扣除菜单、暂停、回放和刻意等待。这一统计不会改写比赛用时和奖牌结果。",
+            "en": "Drive the release build with the keyboard and record uninterrupted video and audio alongside inputs and splits. For the first-finish target of roughly four to six minutes, count active driving separately from menus, pauses, replays and deliberate waiting. This measure leaves race time and medals unchanged."
+          },
+          "file": "Delivery.md"
+        }
+      ]
     ]
   }
 }

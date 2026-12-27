@@ -28,7 +28,7 @@ dlg.addEventListener('click',evt=>{
 all('[data-video]').forEach(b=>b.onclick=()=>{
  const v=document.createElement('video');
  v.playsInline=true;v.controls=true;v.src=b.dataset.video;
- reveal(b.dataset.title+(zh?'　·　V2 参考实机':' · V2 reference'),v);
+ reveal(b.dataset.title,v);
  play(v);
 });
 all('[data-image]').forEach(b=>b.onclick=()=>{
@@ -48,7 +48,7 @@ all('[data-json]').forEach(b=>b.onclick=()=>{
 all('[data-select]').forEach(b=>b.onclick=()=>{
  press(b,'[data-select]');
  all('[data-trace]').forEach(p=>p.hidden=p.dataset.trace!==b.dataset.select);
- $('#trace').classList.toggle('ridgewind',b.dataset.select==='ridgewind');
+ for(const key of Object.keys(samples))$('#trace').classList.toggle(key,key===b.dataset.select);
 });
 all('[data-step]').forEach(b=>b.onclick=()=>{
  const panel=b.closest('.trace');
@@ -100,9 +100,34 @@ if(location.protocol==='https:'||location.protocol==='http:'){
  all('a[href*="index.html"]').forEach(a=>a.href=a.href.replace(/index\.html(?=#|$)/,''));
 }
 if(location.protocol==='file:'){
- all('a[download]').forEach(a=>{
+ all('a[download$=".json"]').forEach(a=>{
   const key=a.download.replace('.json','');
   const data=new Blob([JSON.stringify(samples[key],null,2)+'\n'],{type:'application/json'});
   a.href=URL.createObjectURL(data);
  });
+}
+
+// A still identifies a moment in the edited clip, separate from the game clock.
+for (const panel of all('[data-trace]')) {
+ const sample = samples[panel.dataset.trace].reference;
+ const button = $('[data-replay]', panel);
+ const clip = new URL(sample.video, $('link[rel=icon]').href);
+ function syncReplay() {
+  const i = +$('[data-step][aria-pressed=true]', panel).dataset.step;
+  const event = sample.sampled_events[i];
+  const at = event.event_video_s ?? event.illustrative_frame_s;
+  const time = [Math.floor(at/60), Math.floor(at%60)].map(n => String(n).padStart(2,'0')).join(':');
+  $('small',button).textContent = time;
+  button.onclick = () => {
+   const video = document.createElement('video');
+   video.controls = true;
+   video.playsInline = true;
+   video.src = clip.href;
+   video.currentTime = Math.max(0, at - 1.25);
+   reveal(sample.build + '　/　' + (zh ? event.action.zh : event.action.en) + '　·　' + time, video);
+   play(video);
+  };
+ }
+ all('[data-step]', panel).forEach(b=>b.addEventListener('click', syncReplay));
+ syncReplay();
 }

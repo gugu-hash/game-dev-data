@@ -100,3 +100,15 @@ aside .end{padding:11px 5% 0}.cut img{height:23vw}
 @media print{header,aside,.toc-mobile,.after,.shot i,.crossroad a{display:none!important}.bookwrap{display:block}main{width:100%}figure,tr,.recovery,.cut{break-inside:avoid}.scrolltable{overflow:visible}h2,h3{break-after:avoid}.reading *{print-color-adjust:exact}}
 
 .canyon .cut a:nth-child(5) img{object-position:13% 40%}
+
+.magnet{--accent:#c3acff}
+.passage{scroll-margin-top:115px}
+.passage h3 small{font:500 14px var(--mono);color:var(--teal);margin-right:14px}
+.annotations{border-top:1px solid var(--rule);margin:25px 0 0}
+.annotations p{font-size:15px;padding:10px 0;display:grid;grid-template-columns:25% auto;border-bottom:1px solid var(--rule);gap:12px}
+.annotations b{color:var(--teal);font-weight:600}
+#directory a.major{margin-top:15px;color:#fff}
+#directory a.major.active{color:var(--accent)}
+#directory a.minor{padding-block:6px}
+.reading #delivery{margin-bottom:64px}
+@media(max-width:920px){#directory a.major{margin-top:3px}.passage{scroll-margin-top:115px}.annotations p{grid-template-columns:30% auto}}

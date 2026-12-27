@@ -1,21 +1,21 @@
 {
-  "schema": "game-dev-data/1.1",
+  "schema": "game-dev-data/1.2",
   "task_id": "canyon-grapple-v2",
   "title": {
     "zh": "峡谷钩索 · 泄洪逃生",
     "en": "Sunspire · Flood Escape"
   },
-  "design": "GDD 03",
-  "scope": "Selected game development data. The reference footage predates this brief. Frames illustrate nearby gameplay events.",
+  "design": "Design 02 / public selection",
+  "scope": "Selected task material and observations from an earlier prototype. The edited video illustrates gameplay and is not a qualification run of the revised brief.",
   "brief": {
-    "zh": "在泄洪封路前穿越五段峡谷。让玩家利用绳长、速度和地形主动选择路线，滑行起跳后在空中换锚，落上撤离台。",
-    "en": "Cross five canyon zones before rising water closes the low road. Use rope constraints, momentum and terrain to let players choose a path, slide into a jump, switch anchors in flight and reach the evacuation platform."
+    "zh": "水坝紧急泄洪，巡线员要沿五段检修线撤到对岸高地。低路被淹后，高路依然畅通。最后一段需要借下坡滑行起跳，在空中换锚，落上撤离台。",
+    "en": "Follow a maintenance route through five canyon zones during an emergency dam release. The high road remains open after the low road floods. Slide downhill, launch and change anchors in mid-air to land on the evacuation platform."
   },
   "workspace": {
     "engine": "Unreal Engine 5.5.4",
     "template": "Third Person",
     "target": "Linux Shipping",
-    "public_file_count": 274
+    "public_file_count": 284
   },
   "requirement_index": [
     {
@@ -285,12 +285,12 @@
     ]
   },
   "level_design": {
-    "source": "GDD 03, section 4. Edited bilingual excerpts. Art callouts added for this presentation.",
-    "media": "AI concept illustrations added after the brief. Prototype images and timecodes refer to the earlier V2 build and illustrate related actions, not identical layouts. Coordinates use percentages from the upper-left of each uncropped concept.",
+    "source": "Lead design, section 05. Editorial summaries and annotations.",
+    "media": "Coordinates are percentages measured from the upper left of annotation_source. Stills, clips and game clocks belong to the earlier prototype. Concept images are AI illustrations.",
     "stages": [
       {
         "slug": "camp",
-        "section": "4.1",
+        "section": "5.1",
         "name": {
           "zh": "巡线营地",
           "en": "Patrol camp"
@@ -312,8 +312,8 @@
           "en": "An open riverbank leaves time to look around. Offset the beam, landing and distant mast so aiming at the hook keeps the destination in view."
         },
         "recovery": {
-          "zh": "抓空时角色直接下落。挂上后落短则能看见完整的摆弧，下一次只要调整松手位置。",
-          "en": "A missed hook drops the player straight down. A short landing after a visible arc tells them to adjust the release."
+          "zh": "抓空后仍沿原来的轨迹飞行。挂上后如果落短，下一次可以沿同一条摆弧稍晚松手。",
+          "en": "A missed hook leaves the trajectory unchanged. After a short landing, retry the same arc and release a little later."
         },
         "beats": [
           {
@@ -379,11 +379,12 @@
         },
         "concept": "assets/art-c1.webp",
         "prototype_still": "assets/canyon-zone-1.jpg",
-        "figure": "assets/canyon-route.png"
+        "figure": "assets/canyon-route.png",
+        "annotation_source": "concept"
       },
       {
         "slug": "spillway",
-        "section": "4.2",
+        "section": "5.2",
         "name": {
           "zh": "分洪区",
           "en": "Spillway"
@@ -472,11 +473,12 @@
         },
         "concept": "assets/art-c2.webp",
         "prototype_still": "assets/canyon-zone-2.jpg",
-        "figure": "assets/canyon-route.png"
+        "figure": "assets/canyon-route.png",
+        "annotation_source": "concept"
       },
       {
         "slug": "quarry",
-        "section": "4.3",
+        "section": "5.3",
         "name": {
           "zh": "废弃矿场",
           "en": "Abandoned quarry"
@@ -565,11 +567,12 @@
         },
         "concept": "assets/art-c3.webp",
         "prototype_still": "assets/canyon-zone-3.jpg",
-        "figure": "assets/canyon-mine.png"
+        "figure": "assets/canyon-mine.png",
+        "annotation_source": "concept"
       },
       {
         "slug": "bridge",
-        "section": "4.4",
+        "section": "5.4",
         "name": {
           "zh": "破损索桥",
           "en": "Failing bridge"
@@ -658,11 +661,12 @@
         },
         "concept": "assets/art-c4.webp",
         "prototype_still": "assets/canyon-zone-4.jpg",
-        "figure": "assets/canyon-experience.png"
+        "figure": "assets/canyon-experience.png",
+        "annotation_source": "concept"
       },
       {
         "slug": "extraction",
-        "section": "4.5",
+        "section": "5.5",
         "name": {
           "zh": "高地撤离",
           "en": "Highland extraction"
@@ -751,8 +755,213 @@
         },
         "concept": "assets/art-c5.webp",
         "prototype_still": "assets/canyon-zone-5.jpg",
-        "figure": "assets/canyon-route.png"
+        "figure": "assets/canyon-route.png",
+        "annotation_source": "concept"
       }
+    ],
+    "cover_concept": "assets/art-c5.webp"
+  },
+  "query": {
+    "zh_excerpt": "请基于随附的 UE 5.5.4 第三人称工程，开发一款以钩索摆荡和空中换锚为核心的原创 3D 动作冒险游戏。水坝紧急泄洪，玩家扮演一名巡线员，要沿旧检修线从谷底营地撤到对岸高地。\n\n请把五个区域连成一条完整的逃生路线。玩家在营地练习摆荡，学会用松手时机控制落点。分洪区的低路落脚处宽，水位上涨后却会中断。高路始终可走，对瞄准和速度控制的要求更高。进入矿场后，玩家借下坡滑行的速度跃出坑沿，挂上横移的吊架。越过即将坍塌的索桥，玩家还要在环境威胁下滑行起跳，挂上移动锚，在空中换接下一锚，最后落上撤离台。\n\n让玩家在起跳前看清去向与危险的征兆，在摆荡中判断何时松手，失手后能从附近的安全点再试。每次起跳、挂接和释放都由玩家控制。首次正常通关以 5–8 分钟为目标。熟悉路线后，玩家可以改走另一条路，也可以把相邻的几次摆荡连起来，缩短撤离用时。\n\n保留 TP_ThirdPerson 工程名与模块名。请完成钩索、逃生关卡、机关、专用动作与视听反馈，以及从主菜单到撤离结算、重玩和退出的完整流程。关卡布局、运动参数、美术风格和技术方案由开发团队决定。\n\n请交付可编辑工程、Linux Shipping 包、Docker 一键构建入口、操作说明与素材许可清单。用真实键鼠操作，连续录制一局从出发到撤离的实机画面，另交同版本 120 秒亮点片，并注明各项要求对应的实现和实机记录。",
+    "en_summary": "Build an original third-person escape along a dam maintenance route. Let players carry momentum from a downhill slide into a swing, change anchors in mid-air and land on the evacuation platform. Rising water closes the low road. The high road remains open but demands better aim. Target a first clear in 5–8 minutes.\n\nKeep the Third Person project and module names. Deliver the editable project, a Linux Shipping build, a Docker build entry point, controls, licensing notes, one continuous escape and a two-minute highlight from the same build."
+  },
+  "design_documents": {
+    "layers": [
+      [
+        {
+          "title": {
+            "zh": "旧检修线上的撤离任务",
+            "en": "An escape along the service line"
+          },
+          "body": {
+            "zh": "大坝开始泄洪，巡线员还在谷底的营地。河边的检修道很快就会被淹，通往高地的旧矿运线却只剩下吊架和一座危桥。玩家要沿这两条线路向上攀升，借沿途的锚点荡过断口，赶到对岸高地的撤离台。",
+            "en": "The dam has opened its spillway. A patrol worker is stranded at the valley camp, and the riverside path is about to flood. All that remains of the old mine crossing is a travelling hoist and a failing bridge. Players climb from one route to the other, swinging across gaps to reach the evacuation platform."
+          },
+          "file": "GDD.md"
+        },
+        {
+          "title": {
+            "zh": "第一摆与落点选择",
+            "en": "Choosing a landing on the first swing"
+          },
+          "body": {
+            "zh": "营地岸边有一处固定锚，玩家可以反复试摆。松手太早，双脚可能只够落回近岸。等身体向上摆起，对岸台沿降到脚下，再松手便有机会越过缺口。熟悉这一摆后，玩家还能把落点选在下一段坡道前，借着余速继续跑。",
+            "en": "At camp, players can try the same fixed anchor several times. An early release may drop them back on the near bank. As the swing climbs and the far lip comes into view below their feet, releasing can carry them across. With practice, they can land at the head of the next slope and keep running."
+          },
+          "file": "GDD.md"
+        },
+        {
+          "title": {
+            "zh": "五区的操作节奏",
+            "en": "How the five areas change the pace"
+          },
+          "body": {
+            "zh": "营地留足瞄准时间，分洪区的涨水则会迫使玩家尽快选路。走进矿场，玩家又能停下来看清吊架的行程。到了索桥，迟疑可能让脚下的桥板先一步落下。对岸的坡地留出最后一次观察和助跑的机会，随后要在空中接连完成两摆。",
+            "en": "Camp gives players time to aim. Rising water at the spillway puts a price on hesitation. At the mine they can stop again to study the hoist, while on the bridge a pause may cost them their footing. One last stretch of solid ground lets them plan a run-up before linking two swings in the air."
+          },
+          "file": "GDD.md"
+        },
+        {
+          "title": {
+            "zh": "从失手中判断下一步",
+            "en": "Reading a missed jump"
+          },
+          "body": {
+            "zh": "在矿坑前，起跳速度不足和吊架横移过远都可能导致坠落。前者让玩家始终只能看见高台的侧壁，后者却能让双脚越过台沿，再从平台一侧掠过。回到坡顶，玩家可以分别尝试延长助滑距离，或改在吊架回程时出发。",
+            "en": "A slow launch and a poorly timed hoist can both end in the pit. On a slow swing, only the face of the ledge comes into view. With too much sideways travel, the player clears its height but sails past the side. Back at the slope, they can try a longer slide or set off on the return pass."
+          },
+          "file": "GDD.md"
+        }
+      ],
+      [
+        {
+          "title": {
+            "zh": "坡面滑行与起跳",
+            "en": "Sliding into a jump"
+          },
+          "body": {
+            "zh": "巡线员从坡顶滑下，按空格跃出坑沿。下坡积累的速度一直保留到离地和挂钩之后，影响摆弧和能到达的平台。玩家可以在空中小幅修正方向，把落点往台面内侧移，但起跳时少跑了一大段，空中按住前进也补不回来。",
+            "en": "Sliding downhill builds speed. Pressing Space at the rim carries that speed into the jump and the swing that follows. A small steering input in the air can move a landing in from the edge. Holding forward cannot make up for a substantially shorter run-up."
+          },
+          "file": "01-Movement.md"
+        },
+        {
+          "title": {
+            "zh": "挂接、受力与释放",
+            "en": "Hook, tension and release"
+          },
+          "body": {
+            "zh": "玩家瞄准有效锚点，按住鼠标右键挂接。绳索绷紧，身体开始沿弧线摆动。松开右键，巡线员沿当时的速度和方向飞出。若目标被挡住或超出距离，抓空动作会立即给出提示，角色继续原来的运动，不会被身后更近的锚点拉走。",
+            "en": "Hold the right mouse button over a valid anchor to attach. As the line tightens, the character swings in an arc. Releasing sends them off at their current speed and direction. An obstructed or distant target produces a visible miss. The character stays on course, even if a closer anchor sits behind them."
+          },
+          "file": "02-Grapple.md"
+        },
+        {
+          "title": {
+            "zh": "分洪区的高低两路",
+            "en": "Two routes through the spillway"
+          },
+          "body": {
+            "zh": "分流前能同时看见低处的宽台阶和高路的第一处挂点。低路容得下较大的落点偏差，但水面一旦漫过踏面，台阶就失去支撑。起跳时露出水面的台阶，到落地时可能已经淹没。高路落脚处较窄，涨水后仍可通往矿场。",
+            "en": "The fork offers a view of both the broad lower steps and the first high anchor. The steps forgive a loose landing until water covers them. A step visible at takeoff may be submerged by touchdown. The upper route demands a tighter landing but still leads to the mine after the flood."
+          },
+          "file": "03-Flood.md"
+        },
+        {
+          "title": {
+            "zh": "横移吊架与失稳桥面",
+            "en": "The moving hoist and the failing bridge"
+          },
+          "body": {
+            "zh": "吊架两次经过同一根立柱，一次向高台靠近，一次向外远离。若在这两个时刻分别起跑，滑到坡底时挂点已分处立柱两侧。过坑后，玩家还要看清桥板失稳的征兆，趁脚下仍有支撑跑过危段或提前跃离。",
+            "en": "The hoist passes the same post twice, once towards the ledge and once away from it. Starting on those two passes puts the anchor on opposite sides of the post by the time the player reaches the rim. Beyond the pit, a shifting bridge deck gives them time to run across or leap clear before it falls."
+          },
+          "file": "04-Structures.md"
+        },
+        {
+          "title": {
+            "zh": "高地的最后一次换锚",
+            "en": "The final transfer"
+          },
+          "body": {
+            "zh": "玩家从高地滑行起跳，挂上移动锚，松手后在落地前接住下一锚，最后由撤离台接住双脚。整套动作必须在同一次尝试中完成。直接从第一锚飞到终点、中途落地再挂，或换锚后只擦过台壁，都不能完成撤离。",
+            "en": "The final run starts with a sliding jump onto a moving anchor. Players must release, catch the next anchor before touching down, and land on the evacuation platform in the same attempt. Flying straight there from the first anchor, landing between swings or brushing the wall leaves the escape unfinished."
+          },
+          "file": "05-Escape.md"
+        },
+        {
+          "title": {
+            "zh": "暂停、回点与重玩",
+            "en": "Pause, recovery and replay"
+          },
+          "body": {
+            "zh": "起点之后至少有两处安全点，只有激活后才能从那里重新出发。按 Esc 暂停时，角色、吊架和上涨的水位一起停下。按 R 则返回最近激活的安全点，重新安排起跑。撤离后选择重玩，水位、吊架、桥面和检查点进度一并重置。",
+            "en": "At least two checkpoints follow the start. Each becomes available when activated. Esc freezes the character, hoist and rising water together. R returns the player to the last active checkpoint for another run-up. Replaying after evacuation resets the water, hoist, bridge and checkpoint progress."
+          },
+          "file": "06-Flow.md"
+        },
+        {
+          "title": {
+            "zh": "美术方向与峡谷尺度",
+            "en": "Art direction and scale"
+          },
+          "body": {
+            "zh": "河滩营地的栏杆和踏步与巡线员等比例布置。到了矿场，同样的构件出现在下方坑壁上，玩家可以据此估计落差。登上索桥后，从桥板缝隙望下去，最初贴着脚边流过的河水已远在谷底，前方高地也从天际移到了眼前。",
+            "en": "At camp, rails and steps establish a human scale. Repeating them far below on the mine wall gives the pit a measurable depth. Through the gaps in the bridge deck, the river that once ran at the player’s feet now lies far below, and the distant high ground is finally close."
+          },
+          "file": "01-Art.md"
+        },
+        {
+          "title": {
+            "zh": "摆荡时的镜头与声音",
+            "en": "Camera and sound in motion"
+          },
+          "body": {
+            "zh": "滑行时能听见持续摩擦声，双脚离地时声音随即停止。钩索扣住吊架，短促的扣合声配合绳端动作确认连接。摆过最低点时，近处岩台快速掠过，远处立柱仍保持竖直，让玩家在转头找下一锚的同时判断速度。",
+            "en": "Friction builds during the slide and cuts out as the feet leave the ground. A short click accompanies the hook meeting the hoist. At the bottom of the swing, nearby rock flashes past while distant posts stay upright, giving players a sense of speed as they turn to find the next anchor."
+          },
+          "file": "02-Feedback.md"
+        },
+        {
+          "title": {
+            "zh": "操作引导与瞄准信息",
+            "en": "Teaching controls without blocking the view"
+          },
+          "body": {
+            "zh": "在营地先交代按住右键挂接、松开右键飞出的区别。矿场的滑行说明放在坡顶，撤离段的换锚说明放在助跑之前。起跑后，准星负责提示当前能否挂上，区域名和检查点确认退到画面边缘，留出视野看坡沿与落区。",
+            "en": "Camp introduces the difference between holding to attach and releasing to launch. Sliding is explained at the top of the mine slope, and the final transfer before the run-up. Once moving, the reticle shows whether the anchor is in reach. Area names and checkpoint notices stay clear of the takeoff edge and landing zone."
+          },
+          "file": "03-Interface.md"
+        }
+      ],
+      [
+        {
+          "title": {
+            "zh": "绳索运动与关卡调校",
+            "en": "Designing rope motion and traversal"
+          },
+          "body": {
+            "zh": "开发团队决定绳索运动、角色控制、碰撞与相机的实现方式，也可调整坡度、挂点间距和吊架行程。调校时先比较同一固定锚上早放与晚放的落点，再观察入钩速度和吊架方向各自怎样影响摆弧，确保玩家能据此选择下一次操作。",
+            "en": "The development team chooses how to handle rope motion, controls, collision and camera behaviour. Slope, anchor spacing and hoist travel are open to tuning. Compare early and late releases on a fixed anchor first, then isolate the effects of entry speed and hoist direction so players can act on the difference."
+          },
+          "file": "GDD.md"
+        }
+      ],
+      [
+        {
+          "title": {
+            "zh": "起步工程与制作范围",
+            "en": "Starting project and scope"
+          },
+          "body": {
+            "zh": "工程已有第三人称移动、跳跃、基础相机和角色动作。开发团队保留工程名与模块名，按摆荡需要调整手感，完成滑行、钩索、五区路线和动态机关。角色与自然素材可替换，导入后以人物身高核对比例，再检查碰撞和接地。",
+            "en": "The starting project includes movement, jumping, a third-person camera and basic animation. Keep the project and module names, tune the controls and build the slide, grapple, five areas and moving hazards. Characters and scenery may be replaced. Check scale against the character, then verify collisions and ground contact."
+          },
+          "file": "Delivery.md"
+        },
+        {
+          "title": {
+            "zh": "工程交付与构建复现",
+            "en": "Rebuilding the game"
+          },
+          "body": {
+            "zh": "交付可编辑工程、源文件清单和摘要、Linux 发行包与独立构建日志。分别写明开发容器内的构建命令和宿主机的一键构建入口，附上启动步骤与键鼠操作。素材清单列出各项来源、授权和改动，并将工程版本与运行包对应起来。",
+            "en": "Deliver the editable project, source manifest and digests, Linux release build and independent build log. Document the command inside the development container, the one-step host build, launch instructions and controls. Record asset sources, licences and changes, and identify the project revision behind the package."
+          },
+          "file": "Delivery.md"
+        },
+        {
+          "title": {
+            "zh": "完整撤离记录与亮点片",
+            "en": "Full escape and highlight reel"
+          },
+          "body": {
+            "zh": "用键鼠连续录下从营地到撤离台的一局，保留游戏声音、同步输入、运行状态和一次回点后的继续操作。另交同版本的 120 秒亮点片，注明原片时码。另一条分洪路线或不同松手时机可用补充片段展示，分别标明场次。",
+            "en": "Record a continuous keyboard-and-mouse run from camp to evacuation, including play after a checkpoint return. Keep game audio, input and state in sync. Deliver a 120-second reel from the same build with source timecodes. Identify separate runs used to show the alternate route or a different release."
+          },
+          "file": "Delivery.md"
+        }
+      ]
     ]
   }
 }
