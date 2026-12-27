@@ -60,7 +60,7 @@
   else one('.annot').classList.remove('textmode');
   if(!foto){
    one('.detailText').textContent=drawing?t(s.staging):t(s.recovery);
-   one('.annot').dataset.heading=drawing?(zh?'空间与视线':'Spatial design'):(zh?'GDD 中的失误与恢复':'Recovery in the GDD');
+   one('.annot').dataset.heading=drawing?(zh?'空间与视线':'Spatial design'):(zh?'设计中的失误与恢复':'Recovery in the GDD');
   } else point(chosen);
  }
  function paint(id){
@@ -71,7 +71,7 @@
   many('[data-line]').forEach(el=>{el.hidden=el.dataset.line!==k});
   active('[data-stop]',el=>el.dataset.stop===id);
   if(!hub.dataset.id)one('h2').textContent=k!=='ridgewind'?(zh?'关卡设计':'Level design'):(zh?'赛道设计':'Track design');
-  one('.pageNo').textContent='GDD　§ '+s.section;
+  one('.pageNo').textContent=(zh?'主策划案　§ ':'GDD　§ ')+s.section;
   one('.stagename').textContent=t(s.name);
   one('.themes b').textContent=t(s.theme);
   one('.themes span span').textContent=t(s.light);
@@ -97,7 +97,7 @@
   const tcode=tc(s.prototype_at_s);
   one('[data-play-scene] span').textContent=(zh?'实机 ':'Play ')+tcode;
   one('[data-play-scene]').title=t(s.prototype_topic);
-  one('.booklink').href=path+k+'/gdd/'+local+'#'+s.slug;
+  one('.booklink').href=path+k+'/gdd/'+local+'#'+(zh?'gdd--'+s.section.replace('.','')+'-'+s.name.zh:s.slug);
   focusImage();
   const alt=$('header .lang');
   if(alt)alt.hash=location.hash==='#'+id?id:'';

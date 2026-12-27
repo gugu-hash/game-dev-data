@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="942" viewBox="0 0 1260 942" font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect width="100%" height="100%" fill="#102333"/>
+<text x="40" y="54" fill="#f0f8fb" font-size="32">磁潮穿场    /    关卡节奏与决策</text>
+<text x="40" y="96" fill="#9cb9ce" font-size="20">顺序与目标时长为设计意图，不指定几何布局。地标可等效替换，实际游玩不设倒计时。</text>
+<rect x="38" y="126" rx="14" width="1180" height="142" fill="#19364b"/>
+<text x="59" y="163" fill="#80e0cd" font-size="23">01   一板归位  ·  55 s</text>
+<text x="60" y="201" fill="#c1d4e0" font-size="17">地标   锈轨入口</text>
+<text x="60" y="234" fill="#c1d4e0" font-size="17">风险   板撞止挡</text>
+<text x="500" y="158" fill="#f0f8fb" font-size="18">选择   选择站在滑板哪一侧，先用吸引把它带入低位插槽，还是用排斥留出回身路</text>
+<text x="500" y="183" fill="#f0f8fb" font-size="18">线。</text>
+<text x="500" y="221" fill="#ffcf87" font-size="18">后果   滑板沿轨进入首个插槽，闸门亮起；站错侧会撞止挡并保留可见回退。</text>
+<text x="500" y="246" fill="#ffcf87" font-size="18"></text>
+<rect x="38" y="282" rx="14" width="1180" height="142" fill="#19364b"/>
+<text x="59" y="319" fill="#80e0cd" font-size="23">02   双板错位  ·  65 s</text>
+<text x="60" y="357" fill="#c1d4e0" font-size="17">地标   分拣井</text>
+<text x="60" y="390" fill="#c1d4e0" font-size="17">风险   两板相卡，重板回弹</text>
+<text x="500" y="314" fill="#f0f8fb" font-size="18">选择   先在下层推轻板入框，还是先从高轨出口侧吸出重板，停在交叉区前，再回</text>
+<text x="500" y="339" fill="#f0f8fb" font-size="18">下层推轻板入框？</text>
+<text x="500" y="377" fill="#ffcf87" font-size="18">后果   空框闯入会退板。轻板留框，重板先过，板尾让开才接通侧轨。单送中板遇</text>
+<text x="500" y="402" fill="#ffcf87" font-size="18">断口只退中板；两板相卡则中板停、重板退。</text>
+<rect x="38" y="438" rx="14" width="1180" height="142" fill="#19364b"/>
+<text x="59" y="475" fill="#80e0cd" font-size="23">03   借板过沟  ·  70 s</text>
+<text x="60" y="513" fill="#c1d4e0" font-size="17">地标   断桥沟</text>
+<text x="60" y="546" fill="#c1d4e0" font-size="17">风险   桥板滑脱</text>
+<text x="500" y="470" fill="#f0f8fb" font-size="18">选择   用哪块板架桥或压槽？横桥直达塔前，侧台更稳却要绕行。也可用两板分占</text>
+<text x="500" y="495" fill="#f0f8fb" font-size="18">两处，到塔脚再分别回收。</text>
+<text x="500" y="533" fill="#ffcf87" font-size="18">后果   桥板刚搭边时补推过猛可能滑脱。两端扣住可走桥，侧台升平可绕行，两路</text>
+<text x="500" y="558" fill="#ffcf87" font-size="18">可同时通。踏稳远岸按到达的廊口和各板实际位置交接。</text>
+<rect x="38" y="594" rx="14" width="1180" height="142" fill="#19364b"/>
+<text x="59" y="631" fill="#80e0cd" font-size="23">04   重量换序  ·  70 s</text>
+<text x="60" y="669" fill="#c1d4e0" font-size="17">地标   配重塔</text>
+<text x="60" y="702" fill="#c1d4e0" font-size="17">风险   塔身偏转</text>
+<text x="500" y="626" fill="#f0f8fb" font-size="18">选择   先落重板压住升降台，还是先用轻板开启上层轨；选择决定下一次脉冲能否</text>
+<text x="500" y="651" fill="#f0f8fb" font-size="18">从高位回收。</text>
+<text x="500" y="689" fill="#ffcf87" font-size="18">后果   重板先落，登高接轻板；轻板先落，台面偏转，绕到低处接重板。撤托使接</text>
+<text x="500" y="714" fill="#ffcf87" font-size="18">头错位时，跨缝的中板退回侧线，板尾已过则不退。</text>
+<rect x="38" y="750" rx="14" width="1180" height="142" fill="#19364b"/>
+<text x="59" y="787" fill="#80e0cd" font-size="23">05   环心合流  ·  75 s</text>
+<text x="60" y="825" fill="#c1d4e0" font-size="17">地标   旋转分拣环</text>
+<text x="60" y="858" fill="#c1d4e0" font-size="17">风险   送板错窗</text>
+<text x="500" y="782" fill="#f0f8fb" font-size="18">选择   按轻、中、重的顺序送板，看空槽位置和板速决定何时出手。换侧时按 E</text>
+<text x="500" y="807" fill="#f0f8fb" font-size="18"> 搭乘停稳的板，还是走外圈？</text>
+<text x="500" y="845" fill="#ffcf87" font-size="18">后果   三板依次锁入环心，磁轨由红转蓝、出口开启。错窗或错板只退该板到共用</text>
+<text x="500" y="870" fill="#ffcf87" font-size="18">待命槽，已锁数不变；换板先把它吸回原槽。未送板放过窗口不退板。</text>
+</svg>

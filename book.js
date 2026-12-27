@@ -22,7 +22,9 @@ function position(){
    const node=target.getBoundingClientRect(),box=dir.getBoundingClientRect();
    if(node.bottom>box.bottom-50||node.top<box.top+10)dir.scrollTop+=node.top-box.top-Math.max(25,box.height/2);
  }
- lang.hash=target.hash;
+ const srcChapter={"canyon":{"overview":"gdd","loop":"gdd--03-核心玩法","route":"gdd--05-分区设计","tech":"technical","ui":"interface","camera":"feedback","mechanics":"systems","camp":"gdd--51-巡线营地","spillway":"gdd--52-分洪区","quarry":"gdd--53-废弃矿场","bridge":"gdd--54-破损索桥","extraction":"gdd--55-高地撤离"},"ridgewind":{"overview":"gdd","loop":"gdd--03-核心玩法","route":"gdd--05-赛道与关卡设计","tech":"technical","ui":"interface","camera":"feedback","mechanics":"systems","ridge":"gdd--52-山脊高速弯","pines":"gdd--53-松林组合弯","hairpin":"gdd--54-临崖发卡","descent":"gdd--55-下坡决胜"},"magnet":{"overview":"gdd","loop":"gdd--03-核心玩法","route":"gdd--05-分区设计","tech":"technical","ui":"interface","camera":"feedback","mechanics":"systems","entry":"gdd--51-锈轨入口","well":"gdd--52-分拣井","bridge":"gdd--53-断桥沟","tower":"gdd--54-配重塔","ring":"gdd--55-旋转分拣环"}};
+ const map=srcChapter[[...document.body.classList].find(key=>srcChapter[key])];
+ lang.hash=map?.[target.hash.slice(1)]||target.hash;
  q('.toc-mobile span').textContent=(zh?'目录　/　':'Contents　/　')+target.textContent;
 }
 function menu(value){
