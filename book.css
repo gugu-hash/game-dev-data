@@ -116,3 +116,5 @@ aside .end{padding:11px 5% 0}.cut img{height:23vw}
 .full-original{display:flex;flex-wrap:wrap;gap:9px 20px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);padding:0 0 18px;margin-bottom:28px;color:#48606b}
 .full-original a{font-size:16px;font-weight:650;color:var(--teal)}
 .full-original a:hover{text-decoration:underline}
+
+#systems .discipline-label{margin:28px 0 6px;font-weight:620;font-size:14px;color:var(--teal)}

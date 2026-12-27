@@ -144,3 +144,7 @@ figcaption{color:#c6c9cf;margin-top:8px}
 .original:hover{text-decoration:underline}
 .query+.original{margin-block:21px 0}
 .figures figure{min-width:0}
+
+.layerlinks a{container-type:inline-size}
+@container (max-width:205px){.layerlinks small{display:block;margin-bottom:5px}.layerlinks strong{font-size:14px}}
+@container (max-width:130px){.layerlinks strong{font-size:13px}}

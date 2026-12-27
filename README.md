@@ -12,21 +12,21 @@ Selected game development tasks with illustrated design documents, prototype gam
 
 | 项目 · Project | 关卡设计 · Level design | 实机对照 · Gameplay | 数据 · JSON |
 | --- | --- | --- | --- |
-| [峡谷钩索](https://gugu-hash.github.io/game-dev-data/canyon/) · [Sunspire](https://gugu-hash.github.io/game-dev-data/en/canyon/) | [废弃矿场](https://gugu-hash.github.io/game-dev-data/#canyon-quarry) · [主策划案](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#quarry) | [两次都换锚成功，为什么只有一次撤离？](https://gugu-hash.github.io/game-dev-data/canyon/#contrast) | [17 项需求 · 5 个事件](data/canyon.json) |
-| [雾岭对决](https://gugu-hash.github.io/game-dev-data/ridgewind/) · [Ridgewind Drift](https://gugu-hash.github.io/game-dev-data/en/ridgewind/) | [临崖发卡](https://gugu-hash.github.io/game-dev-data/#ridgewind-hairpin) · [主策划案](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#hairpin) | [为什么最快的一局只拿到银牌？](https://gugu-hash.github.io/game-dev-data/ridgewind/#contrast) | [20 项需求 · 5 个事件](data/ridgewind.json) |
-| [磁潮穿场](https://gugu-hash.github.io/game-dev-data/magnet/) · [Flux Yard](https://gugu-hash.github.io/game-dev-data/en/magnet/) | [旋转分拣环](https://gugu-hash.github.io/game-dev-data/#magnet-ring) · [主策划案](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#gdd--55-旋转分拣环) | [板头进了槽，为什么还会被退回？](https://gugu-hash.github.io/game-dev-data/magnet/#contrast) | [18 项需求 · 5 个事件](data/magnet.json) |
+| [峡谷钩索](https://gugu-hash.github.io/game-dev-data/canyon/) · [Sunspire](https://gugu-hash.github.io/game-dev-data/en/canyon/) | [废弃矿场](https://gugu-hash.github.io/game-dev-data/#canyon-quarry) · [核心玩法和设计大纲](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#quarry) | [两次都换锚成功，为什么只有一次撤离？](https://gugu-hash.github.io/game-dev-data/canyon/#contrast) | [17 项需求 · 5 个事件](data/canyon.json) |
+| [雾岭对决](https://gugu-hash.github.io/game-dev-data/ridgewind/) · [Ridgewind Drift](https://gugu-hash.github.io/game-dev-data/en/ridgewind/) | [临崖发卡](https://gugu-hash.github.io/game-dev-data/#ridgewind-hairpin) · [核心玩法和设计大纲](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#hairpin) | [为什么最快的一局只拿到银牌？](https://gugu-hash.github.io/game-dev-data/ridgewind/#contrast) | [20 项需求 · 5 个事件](data/ridgewind.json) |
+| [磁潮穿场](https://gugu-hash.github.io/game-dev-data/magnet/) · [Flux Yard](https://gugu-hash.github.io/game-dev-data/en/magnet/) | [旋转分拣环](https://gugu-hash.github.io/game-dev-data/#magnet-ring) · [核心玩法和设计大纲](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#gdd--55-旋转分拣环) | [板头进了槽，为什么还会被退回？](https://gugu-hash.github.io/game-dev-data/magnet/#contrast) | [18 项需求 · 5 个事件](data/magnet.json) |
 
 ## 设计文档 · Design documents
 
-每个案例从开发委托开始。**主策划案（GDD.md）** 共 11 章，说明玩家目标、核心玩法、关卡和难度。系统方案包含 6 份系统分册和 3 份专项设计。技术方案由开发团队自行决定。执行规格列明交付内容和公开要求。
+每个案例从开发委托开始。**核心玩法和设计大纲** 共 11 章，说明玩家目标、核心玩法、关卡和难度。**系统方案**共 9 份分册，按玩法策划、关卡策划、系统策划、视听设计和交互设计编排。技术方案由开发团队自行决定。执行规格列明交付内容和公开要求。
 
-| 案例 | 开发委托 | L1 主策划案 | L2 系统方案 | L3 技术方案 | L4 执行规格 |
+| 案例 | 开发委托 | L1 核心玩法和设计大纲 | L2 系统方案 | L3 技术方案 | L4 执行规格 |
 | --- | --- | --- | --- | --- | --- |
-| 峡谷钩索 | [Query](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#query) | [GDD 全文](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#gdd) | [分册与专项](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#systems) | [技术分工](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#technical) | [交付说明](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#delivery) · [公开要求](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#requirements) |
-| 雾岭对决 | [Query](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#query) | [GDD 全文](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#gdd) | [分册与专项](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#systems) | [技术分工](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#technical) | [交付说明](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#delivery) · [公开要求](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#requirements) |
-| 磁潮穿场 | [Query](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#query) | [GDD 全文](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#gdd) | [分册与专项](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#systems) | [技术分工](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#technical) | [交付说明](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#delivery) · [公开要求](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#requirements) |
+| 峡谷钩索 | [Query](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#query) | [大纲全文](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#gdd) | [分册目录](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#systems) | [技术分工](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#technical) | [交付说明](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#delivery) · [公开要求](https://gugu-hash.github.io/game-dev-data/canyon/gdd/#requirements) |
+| 雾岭对决 | [Query](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#query) | [大纲全文](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#gdd) | [分册目录](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#systems) | [技术分工](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#technical) | [交付说明](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#delivery) · [公开要求](https://gugu-hash.github.io/game-dev-data/ridgewind/gdd/#requirements) |
+| 磁潮穿场 | [Query](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#query) | [大纲全文](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#gdd) | [分册目录](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#systems) | [技术分工](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#technical) | [交付说明](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#delivery) · [公开要求](https://gugu-hash.github.io/game-dev-data/magnet/gdd/#requirements) |
 
-中文阅读页支持搜索、章节跳转和原文下载。英文阅读页提供导读，可从页首切换到中文原文。
+中文阅读页支持按策划方向检索、章节跳转和原文下载。网页统一了分册名称与序号，下载文件保留题包原始标题与编号。英文阅读页提供导读，可从页首切换到中文原文。
 
 [四页 Data Card](https://gugu-hash.github.io/game-dev-data/datacard/) 保留原始样例的任务覆盖、质量控制和试跑结果，已移除公司标识。第 4 页按该轮三份作品共同可判定的条目计算得分。参考原型录像和试跑作品分开展示。
 

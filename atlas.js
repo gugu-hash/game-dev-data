@@ -71,7 +71,7 @@
   many('[data-line]').forEach(el=>{el.hidden=el.dataset.line!==k});
   active('[data-stop]',el=>el.dataset.stop===id);
   if(!hub.dataset.id)one('h2').textContent=k!=='ridgewind'?(zh?'关卡设计':'Level design'):(zh?'赛道设计':'Track design');
-  one('.pageNo').textContent=(zh?'主策划案　§ ':'GDD　§ ')+s.section;
+  one('.pageNo').textContent=(zh?'核心玩法和设计大纲　§ ':'Design outline　§ ')+s.section;
   one('.stagename').textContent=t(s.name);
   one('.themes b').textContent=t(s.theme);
   one('.themes span span').textContent=t(s.light);
